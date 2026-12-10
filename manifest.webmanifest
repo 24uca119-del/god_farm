@@ -1,0 +1,16 @@
+{
+  "name": "Botanica Luxe — Clinical & Botanical Skincare",
+  "short_name": "Botanica Luxe",
+  "description": "Clinical and botanical skincare e-commerce storefront, routine finder, order tracker, and operations dashboard.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#3E4A39",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='48' fill='%233E4A39'/%3E%3Cpath d='M96 38c26 22 40 46 40 72 0 24-18 44-40 44s-40-20-40-44c0-26 14-50 40-72z' fill='%23D9E7D0'/%3E%3Cpath d='M96 58v78M96 92c14-10 24-18 28-28M96 108c-14-10-24-18-28-28' stroke='%233E4A39' stroke-width='6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
